@@ -35,7 +35,3 @@ out/
 
 ### VS Code ###
 .vscode/
-
-
-### Don't be (more) stupid ###
-src/main/resources/application.properties
